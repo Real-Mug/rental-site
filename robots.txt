@@ -1,0 +1,28 @@
+# Everyone may crawl everything. The AI search crawlers are named explicitly so
+# the site can be found and quoted in ChatGPT search, Perplexity, Copilot,
+# Claude and Google's AI features as well as in classic search results.
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+Sitemap: https://real-mug.github.io/rental-site/sitemap.xml
